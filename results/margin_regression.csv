@@ -1,0 +1,18 @@
+term,coef_pts,ci_low,ci_high,p_value
+Intercept,34.01,30.92,37.1,0.0
+"C(discount_band, Treatment('None'))[T.High]",-9.19,-11.47,-6.91,0.0
+"C(discount_band, Treatment('None'))[T.Low]",-2.25,-4.51,0.01,0.0512
+"C(discount_band, Treatment('None'))[T.Medium]",-4.57,-6.84,-2.3,0.0001
+"C(segment, Treatment('Government'))[T.Channel Partners]",43.45,42.03,44.87,0.0
+"C(segment, Treatment('Government'))[T.Enterprise]",-32.87,-34.34,-31.41,0.0
+"C(segment, Treatment('Government'))[T.Midmarket]",-1.68,-3.09,-0.27,0.0199
+"C(segment, Treatment('Government'))[T.Small Business]",-19.74,-21.15,-18.33,0.0
+C(product)[T.Carretera],0.27,-1.94,2.49,0.8094
+C(product)[T.Montana],-0.02,-2.29,2.26,0.9889
+C(product)[T.Paseo],0.97,-1.03,2.96,0.3409
+C(product)[T.VTT],0.19,-2.0,2.37,0.8677
+C(product)[T.Velo],1.22,-1.0,3.44,0.2825
+C(country)[T.France],0.35,-1.52,2.21,0.7169
+C(country)[T.Germany],0.19,-1.7,2.08,0.841
+C(country)[T.Mexico],0.29,-1.59,2.17,0.7616
+C(country)[T.United States of America],0.28,-1.57,2.13,0.7684

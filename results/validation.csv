@@ -1,0 +1,7 @@
+check,failing_rows
+gross_sales = units_sold x sale_price,0
+net_sales = gross_sales - discounts,0
+cogs = units_sold x manufacturing_price,536
+profit = net_sales - cogs,0
+duplicate rows,0
+missing values,0

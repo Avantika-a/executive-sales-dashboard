@@ -1,0 +1,26 @@
+segment,country,profit,margin_pct
+Enterprise,United States of America,-175135.0,-4.0
+Enterprise,Canada,-121509.0,-3.1
+Enterprise,Mexico,-120679.0,-3.6
+Enterprise,Germany,-101474.0,-2.5
+Enterprise,France,-95749.0,-2.5
+Midmarket,Germany,85355.0,28.3
+Midmarket,United States of America,127171.0,27.3
+Midmarket,Canada,132489.0,26.0
+Midmarket,Mexico,150546.0,29.5
+Midmarket,France,164542.0,27.7
+Channel Partners,Mexico,170890.0,72.9
+Channel Partners,Germany,247359.0,73.5
+Channel Partners,United States of America,267995.0,73.1
+Channel Partners,France,271581.0,73.0
+Channel Partners,Canada,358978.0,73.1
+Small Business,Mexico,667606.0,9.4
+Small Business,France,730732.0,9.9
+Small Business,Germany,771973.0,10.5
+Small Business,Canada,900799.0,9.8
+Small Business,United States of America,1072059.0,9.4
+Government,United States of America,1703451.0,20.3
+Government,Mexico,2039159.0,20.8
+Government,Canada,2258472.0,21.0
+Government,Germany,2677176.0,23.4
+Government,France,2709915.0,22.3

@@ -1,0 +1,5 @@
+discount_band,rows,net_sales,avg_discount_pct,margin_pct
+None,53,7943654.0,0.0,21.9
+Low,160,34629779.0,2.5,17.9
+Medium,242,38780431.0,7.2,14.4
+High,245,37372487.0,12.5,9.1

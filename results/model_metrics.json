@@ -1,0 +1,9 @@
+{
+  "n": 700,
+  "r2": 0.8876,
+  "adj_r2": 0.8849,
+  "cv10_r2": 0.874,
+  "cv10_r2_segment_only": 0.8601,
+  "cv10_r2_discount_only": -0.0023,
+  "note": "Explanatory model on a 700-row synthetic sample; effects are associations, not causal."
+}

@@ -1,0 +1,30 @@
+// DAX measures to rebuild this dashboard in Power BI Desktop.
+// Table name: financials (load data/clean/financials.csv). Mark a Date table as the date table
+// (see BUILD_GUIDE.md) so time-intelligence measures work.
+
+Net Sales = SUM ( financials[net_sales] )
+Gross Sales = SUM ( financials[gross_sales] )
+Total Discounts = SUM ( financials[discounts] )
+Total COGS = SUM ( financials[cogs] )
+Profit = SUM ( financials[profit] )
+Units Sold = SUM ( financials[units_sold] )
+
+Profit Margin % = DIVIDE ( [Profit], [Net Sales] )
+Discount Rate % = DIVIDE ( [Total Discounts], [Gross Sales] )
+Avg Selling Price = DIVIDE ( [Gross Sales], [Units Sold] )
+
+// Year-over-year (only Q4 exists in both 2013 and 2014 in this dataset)
+Net Sales PY = CALCULATE ( [Net Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Net Sales YoY % = DIVIDE ( [Net Sales] - [Net Sales PY], [Net Sales PY] )
+Profit PY = CALCULATE ( [Profit], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Profit YoY % = DIVIDE ( [Profit] - [Profit PY], [Profit PY] )
+Margin Change (pts) = [Profit Margin %] - DIVIDE ( [Profit PY], [Net Sales PY] )
+
+// Running total for the trend line
+Net Sales YTD = TOTALYTD ( [Net Sales], 'Date'[Date] )
+
+// Share of total, ignoring the visual's own breakdown
+Share of Profit % = DIVIDE ( [Profit], CALCULATE ( [Profit], ALLSELECTED ( financials[segment] ) ) )
+
+// Conditional colour for bars: red when a segment loses money
+Profit Bar Colour = IF ( [Profit] < 0, "#dc3c3d", "#257de0" )
