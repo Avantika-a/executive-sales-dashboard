@@ -19,7 +19,7 @@ Built in Python (DuckDB + Streamlit + Plotly). The same KPIs are written as **DA
 ## Key findings
 
 - **Totals:** $118.7M net sales, **$16.9M profit (14.2% margin)**, 1.13M units, after $9.2M of discounts (7.2% of gross sales).
-- **Strong growth:** Q4 2014 vs Q4 2013 — net sales **+35.7%**, profit **+41.7%**, margin up 0.6 pts, discount rate down 1.6 pts.
+- **Strong growth:** comparing Q4 2014 with Q4 2013, net sales **+35.7%**, profit **+41.7%**, margin up 0.6 pts, discount rate down 1.6 pts.
 - **Enterprise loses money everywhere.** It is 16.5% of sales but makes a **−$0.61M loss (−3.1% margin)**, negative in **all five countries**. This is the headline problem for the business.
 - **Government carries the company:** 44% of sales and **67% of profit** at a 21.7% margin. Channel Partners is tiny (1.5% of sales) but earns a 73% margin.
 - **Discounting is expensive:** margin falls from **21.9% with no discount to 9.1% in the High band**, and High-discount deals are 35% of all rows.
@@ -31,7 +31,7 @@ Built in Python (DuckDB + Streamlit + Plotly). The same KPIs are written as **DA
 
 ### Recommendations
 
-1. **Review Enterprise pricing and costs** — renegotiate or reprice; at a −3% margin every extra Enterprise sale loses money.
+1. **Review Enterprise pricing and costs**: renegotiate or reprice; at a −3% margin every extra Enterprise sale loses money.
 2. **Cap High-band discounts** or require approval: moving High-band deals to the Medium band's margin would add roughly $2M of profit (High band: $37.4M of sales at 9.1% instead of 14.4%).
 3. **Protect Government and grow Channel Partners**, the two highest-margin segments.
 
